@@ -1,0 +1,6 @@
+{
+  "name": "AVENZO",
+  "description": "AVENZO is a quiet precision gym workout planner and training log with calendar planning, supersets, dropsets, and focused rest timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
